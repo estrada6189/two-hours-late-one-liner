@@ -8,7 +8,7 @@ Writes a single short text message to $MAKEFUN_OUTPUT_DIR/entry.txt
 import os
 from pathlib import Path
 
-LINE = "Sir I'm so sorry, just woke up on my bathroom floor still in yesterday's shirt, phone at 2%, running now"
+LINE = "Sir, I'm so sorry, just woke up on my bathroom floor in yesterday's shirt, phone at 2%, 19 missed calls. Running now."
 
 
 def main() -> None:
